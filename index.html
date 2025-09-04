@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page SMK</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans antialiased">
+  <!-- Header -->
+  <header class="fixed top-0 w-full bg-white shadow z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+      <div class="text-xl font-bold text-blue-800">SMKN 1 LEMAHABANG</div>
+      <button id="menu-btn" class="md:hidden text-blue-800">☰</button>
+      <nav id="menu" class="hidden md:flex space-x-6">
+        <a href="#profil" class="hover:text-blue-600">Profil</a>
+        <a href="#program" class="hover:text-blue-600">Program</a>
+        <a href="#fasilitas" class="hover:text-blue-600">Fasilitas</a>
+        <a href="#testimoni" class="hover:text-blue-600">Testimoni</a>
+        <a href="#daftar" class="hover:text-blue-600">Daftar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen flex items-center justify-center text-center text-white" style="background-image: url('assets/hero.jpg'); background-size: cover;">
+    <div class="bg-black bg-opacity-50 p-6 rounded">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Bergabunglah dengan SMK LEMAHABANG</h1>
+      <p class="mb-6">Wujudkan masa depanmu bersama kami</p>
+      <a href="#daftar" class="bg-blue-600 px-6 py-3 rounded shadow hover:bg-blue-700">Daftar Sekarang</a>
+    </div>
+  </section>
+
+  <!-- Profil -->
+  <section id="profil" class="max-w-7xl mx-auto p-8">
+    <h2 class="text-3xl font-bold text-center mb-6">Profil Sekolah</h2>
+    <p class="text-center text-gray-700 mb-6">Sekolah Menengah kejuruan Negri 1 LEMAHABANG dengan akreditasi unggul, fasilitas lengkap, dan kurikulum terkini untuk menyiapkan siswa siap kerja maupun kuliah.</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+      <div class="p-4 bg-gray-100 rounded shadow">Tahun Berdiri: 1995</div>
+      <div class="p-4 bg-gray-100 rounded shadow">Akreditasi: A</div>
+      <div class="p-4 bg-gray-100 rounded shadow">Siswa & Guru: 1200+</div>
+    </div>
+  </section>
+
+  <!-- Program Keahlian -->
+  <section id="program" class="bg-gray-50 p-8">
+    <h2 class="text-3xl font-bold text-center mb-6">Program Keahlian</h2>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="assets/program-rpl.jpg" alt="RPL" class="w-full h-40 object-cover">
+        <div class="p-4 text-center">Rekayasa Perangkat Lunak</div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="assets/program-tkj.jpg" alt="TKJ" class="w-full h-40 object-cover">
+        <div class="p-4 text-center">Teknik Komputer & Jaringan</div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="assets/program-dkv.jpg" alt="DKV" class="w-full h-40 object-cover">
+        <div class="p-4 text-center">Desain Komunikasi Visual</div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="assets/program-akl.jpg" alt="AKL" class="w-full h-40 object-cover">
+        <div class="p-4 text-center">Akuntansi & Keuangan Lembaga</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fasilitas -->
+  <section id="fasilitas" class="max-w-7xl mx-auto p-8">
+    <h2 class="text-3xl font-bold text-center mb-6">Fasilitas</h2>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+      <img src="assets/fasilitas-lab.jpg" alt="Lab Komputer" class="rounded shadow">
+      <img src="assets/fasilitas-library.jpg" alt="Perpustakaan" class="rounded shadow">
+      <img src="assets/fasilitas-workshop.jpg" alt="Workshop" class="rounded shadow">
+      <img src="assets/fasilitas-sport.jpg" alt="Lapangan Olahraga" class="rounded shadow">
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section id="testimoni" class="bg-gray-50 p-8">
+    <h2 class="text-3xl font-bold text-center mb-6">Testimoni Alumni</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+      <div class="bg-white p-6 rounded shadow flex items-center space-x-4">
+        <img src="assets/alumni-andi.jpg" alt="Andi" class="w-16 h-16 rounded-full object-cover">
+        <p>"SMK Modern memberikan saya pengalaman berharga dan keterampilan yang langsung terpakai di dunia kerja."</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow flex items-center space-x-4">
+        <img src="assets/alumni-sinta.jpg" alt="Sinta" class="w-16 h-16 rounded-full object-cover">
+        <p>"Fasilitas yang lengkap dan guru-guru yang profesional membuat saya siap bersaing di dunia industri."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulir Pendaftaran -->
+  <section id="daftar" class="max-w-3xl mx-auto p-8">
+    <h2 class="text-3xl font-bold text-center mb-6">Formulir Pendaftaran</h2>
+    <form class="bg-white p-6 rounded shadow space-y-4">
+      <input type="text" placeholder="Nama Lengkap" class="w-full p-3 border rounded">
+      <input type="email" placeholder="Email" class="w-full p-3 border rounded">
+      <input type="tel" placeholder="No. HP" class="w-full p-3 border rounded">
+      <select class="w-full p-3 border rounded">
+        <option>Pilih Jurusan</option>
+        <option>RPL</option>
+        <option>TKJ</option>
+        <option>DKV</option>
+        <option>AKL</option>
+      </select>
+      <textarea placeholder="Alamat" class="w-full p-3 border rounded"></textarea>
+      <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded hover:bg-blue-700">Kirim Pendaftaran</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-800 text-white p-6 text-center">
+    <p>&copy; 2025 SMKN 1 LEMAHABANG. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
